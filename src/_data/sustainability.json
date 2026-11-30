@@ -1,22 +1,22 @@
 {
-  "page_title": "Sustainability — SILVER & ELEGANT",
-  "meta_description": "Low-volume production, structural permanence, and single-artisan craftsmanship. London.",
+  "page_title": "Sustainability | SILVER & ELEGANT",
+  "meta_description": "Small editions, pieces made to last, and the work of a single master artisan. The SILVER & ELEGANT approach to sustainability.",
   "hero_image": "/assets/about-workshop.png",
   "sections": [
     {
       "label": "Materials",
-      "title": "Structural Integrity Over Volume",
-      "body": "Sustainability is an operational consequence, not an aesthetic claim.\n\nSILVER & ELEGANT works exclusively with small-scale, responsible sourcing for bronze, silver, and gold plating. By maintaining low-volume editions, material extraction and waste remain strictly controlled from the outset."
+      "title": "Integrity Over Volume",
+      "body": "Sustainability, for us, is not a look. It is a consequence of how we work.\n\nSILVER & ELEGANT works with small-scale suppliers for its bronze, silver and gold plating. Because every piece is made in small editions, the materials we use and the waste we create stay limited from the very beginning."
     },
     {
       "label": "Production",
       "title": "The Closed-Loop Workshop",
-      "body": "Every physical piece is executed by a single master artisan in Istanbul's Grand Bazaar.\n\nThis single-artisan model eliminates overproduction and unsold inventory. Within the workshop, metal filings, shavings, and cutoffs are systematically collected and returned to the melting crucible, maintaining an efficient, closed-loop fabrication cycle."
+      "body": "Every piece is completed by hand by a single master artisan.\n\nThis way of working leaves no room for overproduction or unsold stock. Inside the workshop, metal filings, shavings and offcuts are gathered and returned to the melting pot, so that very little is ever lost."
     },
     {
       "label": "Philosophy",
       "title": "Permanence as Standard",
-      "body": "The most sustainable object is one built to outlast its temporal context.\n\nWe construct Future Heirlooms — sculptural forms engineered through structural mass, precise joinery, and durable metalwork. Rejecting seasonal obsolescence, we define sustainability through physical permanence."
+      "body": "The most sustainable object is one made to outlast its time.\n\nWe make future heirlooms: sculptural pieces with real weight, careful joins and lasting metalwork. They do not follow the seasons. For us, sustainability means making something once, and making it to stay."
     }
   ]
 }
