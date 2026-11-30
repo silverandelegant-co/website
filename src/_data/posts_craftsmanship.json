@@ -2,13 +2,18 @@
   "posts": [
     {
       "id": "silver-remembers",
-      "title": "Notes on Craft: The Single Artisan Model",
+      "title": "Notes on Craft: Silver Remembers",
       "date": "2026-04-12",
       "category": "Craftsmanship",
-      "summary": "Scale is often mistaken for authority. SILVER & ELEGANT operates on the opposite conviction: true structural permanence requires focused, unhurried execution.\n\nOur physical production takes place entirely in Istanbul's Grand Bazaar, entrusted to a single master artisan. This single-artisan model rejects assembly-line efficiency in favour of individual accountability. Every physical piece is hand-finished with meticulous control over edge, proportion, and surface density.\n\nComputational iterations and classical drafts remain exact blueprints; the physical reality is completed solely through the discipline of human hands in the workshop.",
+      "summary": "Why every SILVER & ELEGANT piece is made by a single master artisan in Istanbul's Grand Bazaar.",
       "featured_image": "/assets/about-workshop.png",
       "featured": false,
-      "sections": [],
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "Scale is often mistaken for authority. SILVER & ELEGANT works from the opposite conviction: a piece made to last asks for focused, unhurried hands.\n\nEvery piece is made in Istanbul's Grand Bazaar by a single master artisan. There is no assembly line and no division of the work into anonymous stages. One person shapes the piece, refines its edges, balances its proportions and finishes its surface, and that person is accountable for every detail.\n\nSilver remembers how it was worked. The pressure of a tool, the patience of a polish, the moment a surface is judged finished: all of this stays in the metal. A piece made this way carries the trace of a single hand, which is part of what allows it to become an heirloom.\n\n_Seçenek A:_ Whether a design begins as a classical drawing or as a computational study, it becomes a physical object only through this discipline of the hand.\n\n_Seçenek B:_ Every design is resolved in London; it becomes a physical object only through this discipline of the hand."
+        }
+      ],
       "_desc_field": ""
     }
   ]
