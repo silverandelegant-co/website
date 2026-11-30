@@ -18,34 +18,35 @@
     },
     {
       "id": "silver-and-elegant-kaltblut-magazine-the-dish",
-      "title": "Editorial Curation: KALTBLUT Magazine — \"THE DISH\"",
+      "title": "KALTBLUT Magazine: \"THE DISH\"",
       "date": "2026-05-21T19:52:00",
       "category": "Press",
-      "summary": "SILVER & ELEGANT is featured in _KALTBLUT Magazine_'s digital editorial, \"THE DISH\" — situating structural jewellery within an experimental fashion narrative.",
+      "summary": "SILVER & ELEGANT is featured in \"THE DISH\", a digital editorial published by KALTBLUT Magazine.",
       "featured_image": "https://drive.google.com/open?id=1VL1AZGfoxEe9F3FVh0Y1e-v_LtJKVueK&usp=drive_copy",
       "featured": false,
       "sections": [
         {
           "type": "text_block",
-          "body": "SILVER & ELEGANT’s sculptural forms are curated within \"THE DISH,\" a digital editorial published by _KALTBLUT Magazine_.\n\nThe feature places the studio’s architectural silhouettes in dialogue with experimental creative direction. Conceived as micro-sculptures engineered for permanence, the pieces serve as structural anchors within an avant-garde visual framework.\n\nThe editorial is live on _KALTBLUT Magazine_."
+          "body": "SILVER & ELEGANT pieces appear in \"THE DISH\", a digital fashion editorial published by KALTBLUT Magazine.\n\nWithin the editorial's experimental styling, the studio's sculptural silver and bronze bring a sense of weight and stillness. The pieces are worn as part of a wider visual story rather than shown alone, a context that allows their form to be read alongside fabric, gesture and light.\n\nThe full editorial can be viewed on KALTBLUT Magazine's website."
         }
       ],
       "_desc_field": ""
     },
     {
       "id": "silver-and-elegant-borehamwood-times-london-fashion-week",
-      "title": "From Studio to Runway: Paul Costelloe AW26 and Regional Feature",
+      "title": "From Studio to Runway: Borehamwood Times",
       "date": "2026-05-21T19:56:00",
       "category": "Press",
-      "summary": "",
+      "summary": "Borehamwood Times follows SILVER & ELEGANT from its founding to the London Fashion Week AW26 runway with Paul Costelloe.",
       "featured_image": "https://drive.google.com/open?id=1bgaIZ30tWhYin87Zxnv5kI4wxKjda--q&usp=drive_copy",
       "featured": false,
       "sections": [
         {
           "type": "text_block",
-          "body": "_Borehamwood Times_ covers SILVER & ELEGANT’s trajectory from regional studio practice to the London Fashion Week AW26 runway as official jewellery partner to Paul Costelloe.\n\n  \n\nThe profile examines the studio's technical foundation, linking founder Esen Tunalı Sarı’s background in software development to structural jewellery design. By pairing computational design methods with single-artisan physical execution in Istanbul's Grand Bazaar, SILVER & ELEGANT operates outside seasonal fashion cycles to produce permanent sculptural forms — Future Heirlooms engineered for structural longevity.\n\n  \n\nThe London-based studio continues to develop physical editions and computational concepts from its Hertfordshire base."
+          "body": "Borehamwood Times follows the story of SILVER & ELEGANT, from its founding in 2025 to the London Fashion Week AW26 runway as official jewellery partner to Paul Costelloe.\n\nThe profile looks at how founder Esen Tunalı Sarı's background in software development shaped her approach to jewellery, and at the studio's work with a single master artisan in Istanbul's Grand Bazaar. It describes a practice that sits outside seasonal cycles, focused on sculptural pieces made to be kept as future heirlooms."
         }
-      ]
+      ],
+      "_desc_field": ""
     },
     {
       "id": "silver-and-elegant-flanelle-magazine-editorial",
