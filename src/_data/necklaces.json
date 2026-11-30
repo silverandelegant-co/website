@@ -1,3 +1,25 @@
 {
-  "pieces": []
+  "pieces": [
+    {
+      "id": "the-fragment-necklace",
+      "no_detail": false,
+      "collection": "necklaces",
+      "tagline": "",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/1ppdEzmMtTGTFjeTSvlXsXMBvFOpDtgmG/view?usp=drive_link"
+      ],
+      "name": "The Fragment Necklace",
+      "story": "Some of the most beautiful faces of the ancient world were not found in the earth, but in the sea. Bronze statues, lost from ships long ago, lay for centuries on the seabed until fishermen and divers brought them back to the light. The water had darkened them, softened their features and broken some of them apart, yet their expressions stayed as calm as on the day they were made.\n\nThis necklace keeps that dark, quiet face. Half of a face with closed eyes, shaped in a deep, smoky tone like bronze returned from the water, rests in a frame of hand-hammered gold with a raw, uneven edge, hanging from a fine golden collar. Worn at the front or at the back, it carries the same stillness.\n\nHand-finished by a single master artisan.",
+      "_desc_field": ""
+    }
+  ]
 }
