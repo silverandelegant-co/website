@@ -41,6 +41,27 @@
       "name": "The Three Stones Ring",
       "story": "In early medieval workshops, precious stones were rare, and no two were ever alike. Goldsmiths did not cut them to match one another. They took each stone as it came, long or round or square, and built a small golden frame around it, placing it wherever it seemed to belong. The result was never perfectly symmetrical, and that was its beauty: each piece looked as if it had been gathered over a lifetime, one stone at a time.\n\nThis ring keeps that way of working. A wide band of hand-hammered gold, edged with a fine twisted line, carries three deep raspberry-red stones in three different shapes, each held in its own beaded golden setting and placed freely across the surface, like treasures collected rather than arranged.\n\nHand-finished by a single master artisan.",
       "_desc_field": ""
+    },
+    {
+      "id": "the-gaze-ring",
+      "no_detail": false,
+      "collection": "rings",
+      "tagline": "A rare ancient face that turns to look at you.",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/1sqtiAliQaVsCdZgPpXhkydxe8ad8stMo/view?usp=sharing"
+      ],
+      "name": "The Gaze Ring",
+      "story": "Almost every face on an ancient coin was shown in profile. A profile was easier to carve into a small die, and it lasted: a flat side view could pass through thousands of hands without wearing away. Only a few rare masters dared to show a face turned towards the viewer. It was far harder to cut, and the nose, the highest point, was the first thing to be worn smooth by time. These facing heads were admired then, and are treasured now, because they do something almost no other coin does: they look back at you.\n\nThis ring keeps that rare gaze. A face with soft, flowing hair, turned gently towards the viewer, shaped in a cool silver tone and set in a frame of warm gold, so that each time you look at your hand, it looks at you too.\n\nHand-finished by a single master artisan.",
+      "_desc_field": ""
     }
   ]
 }
