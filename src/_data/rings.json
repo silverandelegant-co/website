@@ -1,3 +1,46 @@
 {
-  "pieces": []
+  "pieces": [
+    {
+      "id": "the-dewdrop-ring",
+      "no_detail": false,
+      "collection": "rings",
+      "tagline": "A drop of light, held between two shells.",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/10MNx705BwT2ZzNiRFKvVt2iU5WYkAakE/view?usp=sharing"
+      ],
+      "name": "The Dewdrop Ring",
+      "story": "For a very long time, no one knew how a pearl was made. Ancient writers believed that on certain nights, shells rose to the surface of the sea and opened to the sky. A single drop of dew would fall inside, and the shell would close around it and carry it back down to the deep, where, slowly, it became a pearl. Clear dew made a bright pearl; a cloudy sky made a dull one.\n\nThis ring keeps that old belief. A single pearl-white drop sits at its centre, held between two ribbed golden shells, with fine branches like coral rising above and a lace of textured gold spreading below, as if the whole piece had just been lifted from the sea.",
+      "_desc_field": ""
+    },
+    {
+      "id": "the-three-stones-ring",
+      "no_detail": false,
+      "collection": "rings",
+      "tagline": "Three stones, each set exactly as it was found.",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/1XjJE8YkF6JCwQiFGgovdEf3GAVLkr2ee/view?usp=sharing"
+      ],
+      "name": "The Three Stones Ring",
+      "story": "In early medieval workshops, precious stones were rare, and no two were ever alike. Goldsmiths did not cut them to match one another. They took each stone as it came, long or round or square, and built a small golden frame around it, placing it wherever it seemed to belong. The result was never perfectly symmetrical, and that was its beauty: each piece looked as if it had been gathered over a lifetime, one stone at a time.\n\nThis ring keeps that way of working. A wide band of hand-hammered gold, edged with a fine twisted line, carries three deep raspberry-red stones in three different shapes, each held in its own beaded golden setting and placed freely across the surface, like treasures collected rather than arranged.\n\nHand-finished by a single master artisan.",
+      "_desc_field": ""
+    }
+  ]
 }
