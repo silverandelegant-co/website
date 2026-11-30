@@ -1,3 +1,26 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "the-one-who-listens",
+      "date": "2026-11-30",
+      "category": "Philosophy",
+      "featured_image": "",
+      "featured": false,
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "**The Figure on the Body**\n\nFor most of history, jewellery has carried signs: a sun, an eye, a serpent, a knot. Far more rarely, it has carried a person. To wear a figure is different from wearing a symbol. A symbol speaks of an idea. A figure brings a presence, someone who goes with you through the hours of an ordinary day.\n\n**The Daughters of Memory**\n\nIn ancient myth, the Muses were the daughters of Memory. They were nine sisters, each the keeper of an art: poetry, music, history, dance and the study of the stars. Before a poem was spoken or a song was sung, the poet would call on them and wait. Nothing began without that moment of listening.\n\nIt is a moment we rarely speak about. Every piece of work has one: the pause before the first line, the first gesture, the first shape. It is not yet an idea, only the feeling that one is near.\n\n**The Moment Before**\n\nThe Muse Cuff holds that moment. A woman in relief, her hair softly waved, her hand raised towards her face, as if a thought has just begun to arrive and has not yet found its words. The wide band around her is left uneven and warm, the light gathering on every raised line, so that the figure seems to rise slowly from the metal, the way a thought rises from silence.\n\nWorn on the wrist, she sits where the hand begins its work: close to every gesture, every line written, every thing made.\n\n**Made by Hand**\n\nThe cuff is hand-finished by a single master artisan. Its surface keeps the small marks of the hand, so that the figure carries a trace of the person who shaped it, and of the long, patient listening that every made thing begins with."
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/16wU85KOrd_jTkfYtYBD-NI_F1XkDHBGS",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "title": "The One Who Listens",
+      "summary": "On the Muse Cuff, and the quiet moment before something begins.",
+      "_desc_field": ""
+    }
+  ]
 }
