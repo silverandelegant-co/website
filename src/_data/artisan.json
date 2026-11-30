@@ -1,44 +1,44 @@
 {
   "menu_label": "The Creative Technologist",
-  "page_title": "Esen Tunalı Sarı — Founder & Creative Director",
-  "meta_description": "Discover the personal story of Esen Tunalı Sarı, the software developer and creative director harmonising artificial intelligence with bespoke jewellery design at SILVER & ELEGANT.",
-  "hero_image": "/assets/pieces/esentunalisari-1.jpeg",
+  "page_title": "Esen Tunalı Sarı | Founder & Creative Director",
+  "meta_description": "The story of Esen Tunalı Sarı FRSA, founder and creative director of SILVER & ELEGANT, whose work joins a background in software with a discipline of metal and craft.",
+  "hero_image": "/assets/pieces/o4a2783.jpg",
   "heading": "The Creative Technologist",
   "subheading": "Esen Tunalı Sarı",
   "sections": [
     {
       "type": "text_block",
       "label": "Founder & Creative Director",
-      "body": "Esen Tunalı Sarı is the Founder and Creative Director of SILVER & ELEGANT. A Fellow of the Royal Society of Arts (FRSA), her practice merges architectural rigor, computational form, and traditional metal discipline. Shaped by living and working across Bulgaria, Turkey, the Netherlands, and the United Kingdom, her London-based studio approaches jewellery not as ornament, but as structural art intended for permanence."
+      "body": "Esen Tunalı Sarı is the Founder and Creative Director of SILVER & ELEGANT and a Fellow of the Royal Society of Arts. Trained in computer programming and formerly a software developer, she brings to jewellery the same attention to structure, precision and detail. Her outlook has been shaped by living and working across Bulgaria, Turkey, the Netherlands and the United Kingdom. From her London studio, she approaches jewellery not as ornament but as sculptural form intended to last."
     },
     {
       "type": "text_block",
       "label": "Design Philosophy",
-      "body": "SILVER & ELEGANT operates at the intersection of architectural precision and singular craftsmanship. Our work spans classical physical production and algorithmic concepts, each piece engineered for single-artisan physical execution in Istanbul. Through the Physical Fidelity Protocol, our digital and physical iterations maintain absolute geometric alignment.\n\nPermanence is structural. The work exists where calculated form meets the discipline of metal."
+      "body": "SILVER & ELEGANT works at the meeting point of architectural restraint and singular craftsmanship. Each piece is designed and curated in London and hand-finished by a master artisan in Istanbul's Grand Bazaar.\n\nPermanence is structural. The work exists where considered form meets the discipline of metal."
     },
     {
       "type": "text_block",
-      "body": "We build sculptural forms informed by architectural minimalism. SILVER & ELEGANT rejects disposable design in favour of deliberate permanence. Every work is conceived as a future heirloom: structural, enduring, and resolved.",
+      "body": "We create sculptural forms informed by architectural minimalism. SILVER & ELEGANT sets aside disposable design in favour of deliberate permanence. Every piece is conceived as a future heirloom: structural, enduring and resolved.",
       "label": "Brand Vision"
     },
     {
       "type": "text_block",
-      "body": "Founded in London in January 2025 by Esen Tunalı Sarı, FRSA, the studio develops high-concept sculptural jewellery with rigorous design discipline.\n\n1.  **London Fashion Week AW26:** Official Jewellery Partner to Paul Costelloe for the runway opening presentation.\n2.  **Industry Recognition:** Finalist for Business Innovation at the SME Hertfordshire Business Awards 2026; Featured Designer at Not Just A Label (NJAL); selected for Wolf & Badger Editor's Picks.\n3.  **Editorial:** Featured in _Flanelle Magazine_ and _KALTBLUT Magazine_.",
+      "body": "Esen founded SILVER & ELEGANT in London in January 2025. Within its first two years, the studio was selected by the British Fashion Council for the official London Fashion Week designer profile, partnered with Paul Costelloe on the runway for London Fashion Week AW26 and received Silver for Business Innovation at the SME Hertfordshire Business Awards 2026. In 2026 she also founded AI Business Studio London, a consultancy advising founders on visual storytelling.",
       "label": "Career Highlights"
     },
     {
       "type": "text_block",
-      "body": "The studio develops work across two distinct streams: classical physical designs and algorithmic concepts. To govern this duality, we created the Physical Fidelity Protocol — an internal system ensuring absolute geometric and material accuracy between digital generation and the true physical object. Visuals never distort reality.\n\n###",
+      "body": "The studio uses generative tools for visual storytelling and campaign imagery, never in place of the physical object. To keep the two aligned, Esen developed the Physical Fidelity Protocol: a method of checking every image against the real piece for scale, stone placement, silhouette, material and colour. An image may set a scene; it must never change the object.",
       "label": "Methodology: Physical Fidelity Protocol"
     },
     {
       "type": "text_block",
-      "body": "Every piece is conceived in London and engineered for single-artisan physical execution in Istanbul's Grand Bazaar. We prioritize singular, focused craftsmanship over mass assembly. Physical editions are completed entirely by hand by a master artisan; pending algorithmic concepts remain formally resolved prior to fabrication.",
+      "body": "Every piece is conceived in London and completed by hand by a single master artisan in Istanbul's Grand Bazaar. We favour focused, individual craftsmanship over mass assembly, and each piece is hand-finished before it reaches its owner.",
       "label": "Production & Execution"
     },
     {
       "type": "text_block",
-      "body": "**London Fashion Week AW26:** Official Jewellery Partner to Paul Costelloe for the opening runway presentation.\n\n**Awards:** Finalist for Business Innovation, SME Hertfordshire Business Awards 2026.\n\n**Curation:** Featured Designer at Not Just A Label (NJAL); selected for Wolf & Badger Editor's Picks.\n\n**Press:** Featured in _Flanelle Magazine_ and _KALTBLUT Magazine_.",
+      "body": "London Fashion Week AW26: Official Jewellery Partner to Paul Costelloe for the opening runway presentation.\n\nBritish Fashion Council: Selected for the official London Fashion Week designer profile, 2026.\n\nAwards: Silver, Business Innovation, SME Hertfordshire Business Awards 2026.\n\nCuration: Designer profile on Not Just A Label (NJAL).\n\nPress: Featured in Tatler, Flanelle Magazine and KALTBLUT Magazine.",
       "label": "Selected Recognition & Press"
     }
   ]
