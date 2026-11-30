@@ -437,6 +437,27 @@
       "name": "The Half Sun Coin Earrings",
       "story": "In the ancient world, a coin was more than money. It carried a face in profile, small enough to hold in the palm and strong enough to travel for centuries. Long ago, people began setting coins into gold and wearing them close, turning a portrait passed from hand to hand into something personal and lasting.\n\nThese earrings keep that old gesture. A small, darkened medallion with a profile portrait, framed in a fine golden rim, sits above a wide half circle of hand-hammered gold, like a sun just rising over the horizon. Each hammer mark catches the light differently, so no two ever look quite the same.\n\nHand-finished by a single master artisan.",
       "_desc_field": ""
+    },
+    {
+      "id": "the-cartouche-earrings",
+      "no_detail": false,
+      "collection": "earrings",
+      "tagline": "A name held in gold, kept safe for eternity.",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/1tITIheHeDroLOgeCRvY8wzPFv6bkl8OH/view?usp=sharing"
+      ],
+      "name": "The Cartouche Earrings",
+      "story": "In ancient Egypt, a royal name was never written alone. It was placed inside an oval ring of rope, tied at one end, called shenu, from the word for encircling. The ring stood for everything the sun passes over, and for eternity itself; a name held within it would never be lost. Centuries later, these same ovals became the key that allowed hieroglyphs to be read again for the first time in more than a thousand years.\n\nThese earrings keep that form: a column of signs in relief inside a golden oval, the tied rope at its base, and above it, a cabochon of natural green stone. For the Egyptians, green was the colour of new growth and of life returning.\n\nHand-finished by a single master artisan.",
+      "_desc_field": ""
     }
   ]
 }
