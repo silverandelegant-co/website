@@ -62,6 +62,27 @@
       "name": "The Gaze Ring",
       "story": "Almost every face on an ancient coin was shown in profile. A profile was easier to carve into a small die, and it lasted: a flat side view could pass through thousands of hands without wearing away. Only a few rare masters dared to show a face turned towards the viewer. It was far harder to cut, and the nose, the highest point, was the first thing to be worn smooth by time. These facing heads were admired then, and are treasured now, because they do something almost no other coin does: they look back at you.\n\nThis ring keeps that rare gaze. A face with soft, flowing hair, turned gently towards the viewer, shaped in a cool silver tone and set in a frame of warm gold, so that each time you look at your hand, it looks at you too.\n\nHand-finished by a single master artisan.",
       "_desc_field": ""
+    },
+    {
+      "id": "the-fragment-ring",
+      "no_detail": false,
+      "collection": "rings",
+      "tagline": "",
+      "materials": [
+        "Gümüş / Bronze Core"
+      ],
+      "featured": false,
+      "wolfandbadger": "",
+      "more4id": "",
+      "njal": "",
+      "video_url": "",
+      "images": [],
+      "drive_images": [
+        "https://drive.google.com/file/d/1_Gjyim_P7qwpSs9pvXSL4zM9ZKRdW_dw/view?usp=sharing"
+      ],
+      "name": "The Fragment Ring",
+      "story": "Sculptors of the ancient world often worked on faces that were never meant to be complete. Some statues were left unfinished in the workshop, the face half emerging from the stone. Others reached us broken, a cheek and a closed eye surviving where the rest was lost. Centuries later, artists came to see these fragments as whole in their own way: what remains is enough, and the silence around it does the rest.\n\nThis ring keeps that silence. Half of a calm face with closed eyes, shaped in a cool silver tone like weathered marble, rests inside a frame of hand-hammered gold with a raw, uneven edge, as if it had just been lifted from the earth and set on the hand.\n\nHand-finished by a single master artisan.",
+      "_desc_field": ""
     }
   ]
 }
