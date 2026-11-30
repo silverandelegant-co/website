@@ -21,6 +21,28 @@
       "title": "The One Who Listens",
       "summary": "On the Muse Cuff, and the quiet moment before something begins.",
       "_desc_field": ""
+    },
+    {
+      "id": "between-two-worlds",
+      "date": "2026-11-30",
+      "category": "Philosophy",
+      "featured_image": "",
+      "featured": false,
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "**A Figure of the Crossing**\n\nThe mermaid has never belonged entirely to one place. Half of her lives in the air, half in the water. In old sea stories, she appeared where the waves met the shore, at the very edge of the known world. Sailors watched for her on long voyages; she was the sign that they were between one land and the next.\n\nShe is, in a way, a figure of the crossing itself.\n\n**Neither Here Nor There**\n\nAnyone who has lived between places knows this feeling. Between languages, between cities, between one life and the next, you are never wholly in one world. For a long time this can feel like a loss. Slowly, it becomes something else: a way of holding two worlds at once, without having to choose.\n\nThe mermaid does not choose. She carries both.\n\n**The Ring**\n\nThe Mermaid Ring wraps that crossing around the finger. Her body curves along the band, her tail covered in fine, hand-drawn scales, her hair rising above her like a wave about to break. She is never quite still: from one side she is a woman, from the other she is the sea.\n\nIt is a piece for those who move, and for those who have found that home can be more than one place.\n\n**Made by Hand**\n\nThe ring is hand-finished by a single master artisan. Every scale and every strand of her hair is shaped and refined by hand, so that no two are ever exactly alike, just as no two crossings are ever the same."
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/1Cdmape2dC9XZnKsGLNc2aeeRSFkynFd8",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "title": "Between Two Worlds",
+      "summary": "On the Mermaid Ring, and the figure who belongs to both shores.",
+      "_desc_field": ""
     }
   ]
 }
