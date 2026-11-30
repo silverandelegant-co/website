@@ -1,12 +1,22 @@
 {
   "page_title": "How We Work | Silver & Elegant",
-  "meta_description": "How SILVER & ELEGANT works: independent design, single-artisan hand-finishing and a small, considered distribution.",
+  "meta_description": "How SILVER & ELEGANT works: independent design in London, single-artisan hand-finishing and a small, considered distribution.",
   "hero_image": "https://drive.google.com/open?id=1Fgo-e2VDK7Qtb_TLLedYQpgGigVfqI78&usp=drive_copy",
   "sections": [
     {
       "label": "Distribution",
-      "title": "Curated Global Retailers",
-      "body": "Each piece is designed and curated in London and hand-finished in Istanbul's Grand Bazaar.\n\nPieces are available through our own website and a small number of curated platforms, including Etsy and Not Just A Label.\n\nFrom the first design to the final hand-finishing in Istanbul's Grand Bazaar, every stage is overseen by the studio, so that each piece leaves us as a future heirloom."
+      "title": "A Small, Considered Presence",
+      "body": "Each piece is designed in London and hand-finished by a single master artisan.\n\nOur pieces are available through our own website and a small number of carefully chosen platforms, including Etsy and Not Just A Label. We prefer to be in a few places, and to be there well.\n\nFrom the first drawing to the final touch of the hand, every stage is overseen by the studio, so that each piece leaves us ready to be kept, and one day passed on."
+    },
+    {
+      "label": "Design",
+      "title": "Independent by Choice",
+      "body": "SILVER & ELEGANT is an independent studio. There are no investors to answer to and no seasonal calendar to follow.\n\nEach collection begins with a single question about form, memory or movement, and takes as long as it needs. New pieces arrive when they are ready, not when the season asks for them."
+    },
+    {
+      "label": "Making",
+      "title": "One Pair of Hands",
+      "body": "Every piece is completed by one master artisan, by hand and one at a time.\n\nWe make in small editions, so that nothing is produced without a reason and nothing is left unworn. When an edition ends, it may not return in the same form, which is part of what makes each piece its own."
     }
   ],
   "intro": ""
