@@ -1,22 +1,22 @@
 {
-  "page_title": "Studio | Silver & Elegant",
-  "meta_description": "Inside the dual-city practice of Silver & Elegant — London design and Istanbul master craftsmanship.",
+  "page_title": "Studio | SILVER & ELEGANT",
+  "meta_description": "Inside the two-city practice of SILVER & ELEGANT: design direction in London, master craftsmanship in Istanbul's Grand Bazaar.",
   "hero_image": "https://drive.google.com/open?id=1bgaIZ30tWhYin87Zxnv5kI4wxKjda--q&usp=drive_copy",
   "sections": [
     {
       "label": "The Founder",
       "title": "Esen Tunalı Sarı FRSA",
-      "body": "SILVER & ELEGANT reflects the design discipline and creative direction of its founder, Esen Tunalı Sarı, FRSA. Bridging architectural structure, classical jewellery traditions, and computational design, the London studio develops sculptural works conceived for permanence. The practice rejects trend-driven cycles in favour of resolved, enduring form."
+      "body": "SILVER & ELEGANT reflects the design discipline and creative direction of its founder, Esen Tunalı Sarı FRSA. Drawing on architectural structure, classical jewellery traditions and computational design, the London studio develops sculptural pieces conceived to last. The practice sets aside trend-driven cycles in favour of resolved, enduring form."
     },
     {
-      "label": "The Craft / Production",
-      "title": "Atelier Kapalıçarşı",
-      "body": "Our collection encompasses two distinct design paths: classical pieces developed through traditional design methods in Türkiye, and computational concepts developed within our studio. Physical production is concentrated entirely in Istanbul’s Grand Bazaar, brought into reality by a single master artisan. Completed physical editions are hand-finished individually, while pending algorithmic designs remain precisely resolved prior to physical execution."
+      "label": "The Craft ",
+      "title": "The Grand Bazaar Atelier",
+      "body": "The collection follows two design paths: classical pieces developed through traditional methods in Türkiye, and computational concepts explored in our London studio. Every piece, whichever path it begins on, is made in Istanbul's Grand Bazaar by a single master artisan and hand-finished individually."
     },
     {
       "label": "The Workspace",
-      "title": "Borehamwood & Istanbul",
-      "body": "The studio operates between London and Istanbul. Design direction, computational development, and material alignment under the Physical Fidelity Protocol take place in London. Classical design iterations and single-artisan physical casting are executed in Istanbul’s Grand Bazaar. This dual structure maintains both conceptual rigor and master-level metal discipline."
+      "title": "London & Istanbul",
+      "body": "The studio works between two cities. In London, the brand's design direction, visual world and Physical Fidelity Protocol take shape. In Istanbul's Grand Bazaar, a single master artisan casts and hand-finishes each piece. Together, the two cities hold the studio's balance of considered design and master metalwork."
     }
   ]
 }
