@@ -6,9 +6,14 @@
       "category": "Philosophy",
       "featured_image": "https://drive.google.com/open?id=1GOBD7FHIqvO4Dp3GUnhDZFCYMvvm01IY&usp=drive_copy",
       "featured": false,
-      "sections": [],
-      "title": "On Structure and Permanence",
-      "summary": "SILVER & ELEGANT approaches jewellery not as ornament, but as micro-sculpture. The work focuses on mass, negative space, and the physical presence of metal against the body.\n\nEvery design begins with uncompromising geometric intent. Whether conceived through classical drawing methods or computational frameworks, each form is engineered for single-artisan physical execution in Istanbul's Grand Bazaar. We do not produce for seasonal turnover. We construct Future Heirlooms — resolved, enduring objects built to retain their structural weight across generations.\n\nThe form does not decorate. It remains.",
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "Most of the pieces we make are heavier than people expect. That is deliberate. When a bronze cuff or a silver pendant is picked up for the first time, its weight is usually the first thing a person notices, before the motif or the finish.\n\nWe think of jewellery as small sculpture, so we begin with the same questions a sculptor would ask. How much metal does the form need? Where does it sit on the body, and how does it move when the wearer moves? What happens to the space around it?"
+        }
+      ],
+      "title": "On Weight",
+      "summary": "A short note on why weight matters in the way SILVER & ELEGANT approaches jewellery.",
       "_desc_field": ""
     }
   ]
