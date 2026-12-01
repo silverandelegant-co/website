@@ -65,12 +65,10 @@
     },
     {
       "id": "the-fragment-ring",
-      "no_detail": false,
+      "no_detail": true,
       "collection": "rings",
       "tagline": "",
-      "materials": [
-        "Gümüş / Bronze Core"
-      ],
+      "materials": [],
       "featured": false,
       "wolfandbadger": "",
       "more4id": "",
@@ -80,9 +78,8 @@
       "drive_images": [
         "https://drive.google.com/file/d/1_Gjyim_P7qwpSs9pvXSL4zM9ZKRdW_dw/view?usp=sharing"
       ],
-      "name": "The Fragment Ring",
-      "story": "Sculptors of the ancient world often worked on faces that were never meant to be complete. Some statues were left unfinished in the workshop, the face half emerging from the stone. Others reached us broken, a cheek and a closed eye surviving where the rest was lost. Centuries later, artists came to see these fragments as whole in their own way: what remains is enough, and the silence around it does the rest.\n\nThis ring keeps that silence. Half of a calm face with closed eyes, shaped in a cool silver tone like weathered marble, rests inside a frame of hand-hammered gold with a raw, uneven edge, as if it had just been lifted from the earth and set on the hand.\n\nHand-finished by a single master artisan.",
-      "_desc_field": ""
+      "name": "",
+      "story": ""
     }
   ]
 }
