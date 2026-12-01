@@ -7,6 +7,10 @@
     "build": "npx @11ty/eleventy"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^15.0.3"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

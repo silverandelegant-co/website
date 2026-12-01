@@ -33,9 +33,9 @@ eleventyComputed:
       {% if loop.last %}
       <!-- Call to action on the last section -->
       <div class="reveal" style="margin-top:2.5rem; display:flex; gap:1rem; flex-wrap:wrap;">
-        {% if settings.wolfandbadger %}
-        <a href="{{ settings.wolfandbadger }}" target="_blank" rel="noopener" class="btn btn-outline-dark"
-          id="about-wb-link">Shop on Wolf &amp; Badger</a>
+        {% if settings.etsy %}
+        <a href="{{ settings.etsy }}" target="_blank" rel="noopener" class="btn btn-outline-dark"
+          id="about-wb-link">Shop on Etsy</a>
         {% endif %}
         {% if settings.more4id %}
         <a href="{{ settings.more4id }}" target="_blank" rel="noopener" class="btn btn-outline-dark"
@@ -69,7 +69,7 @@ eleventyComputed:
 
 </div>
 
-{% if settings.wolfandbadger or settings.more4id or settings.njal %}
+{% if settings.etsy or settings.more4id or settings.njal %}
 <div class="wb-strip" id="wb-strip"
   style="background: var(--c-cream); border-top: 1px solid var(--c-border); border-bottom: 1px solid var(--c-border); padding: 5rem 2rem; text-align: center;">
   <div
@@ -80,14 +80,14 @@ eleventyComputed:
     <div
       style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4.5rem; align-items: stretch; width: 100%;">
 
-      {% if settings.wolfandbadger %}
-      <a href="{{ settings.wolfandbadger }}" target="_blank" rel="noopener"
+      {% if settings.etsy %}
+      <a href="{{ settings.etsy }}" target="_blank" rel="noopener"
         style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-decoration: none; color: var(--c-ink); opacity: 0.75; transition: all 0.3s var(--ease); max-width: 200px; flex: 1 1 180px;"
         onmouseover="this.style.opacity='1'; this.style.transform='translateY(-2px)'"
         onmouseout="this.style.opacity='0.75'; this.style.transform='translateY(0)'">
         <div
           style="height: 40px; display: flex; align-items: center; justify-content: center; width: 100%; color: var(--c-ink);">
-          {% include "logos/wolf-and-badger.svg" %}
+          {% include "logos/etsy.svg" %}
         </div>
         <span
           style="font-family: var(--font-sans); font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--c-muted); margin-top: 0.8rem;">Official
