@@ -16,7 +16,7 @@
           "body": "SILVER & ELEGANT is featured on NOT JUST A LABEL (NJAL), the international platform dedicated to contemporary independent fashion designers.\n\nThe feature highlights the studio's approach to jewellery as wearable sculpture and its idea of future heirlooms: pieces made to last rather than follow the season. Each is conceived in London and made by a single master artisan in Istanbul's Grand Bazaar."
         }
       ],
-      "featured": true,
+      "featured": false,
       "_desc_field": ""
     },
     {
@@ -64,7 +64,7 @@
           "body": "_Borehamwood Times_ documents the trajectory of SILVER & ELEGANT from its Hertfordshire studio to London Fashion Week AW26.\n\nThe feature explores how founder Esen Tunalı Sarı’s background in software development informs the studio’s computational design methodology and single-artisan physical execution in Istanbul's Grand Bazaar. The article highlights the brand's emergence as an official jewellery partner to Paul Costelloe for the runway opening show during its inaugural year."
         }
       ],
-      "featured": true,
+      "featured": false,
       "_desc_field": ""
     },
     {
@@ -92,7 +92,7 @@
           "caption": ""
         }
       ],
-      "featured": true,
+      "featured": false,
       "_desc_field": ""
     },
     {
@@ -128,7 +128,7 @@
       "date": "2026-06-10",
       "category": "Philosophy",
       "featured_image": "https://drive.google.com/open?id=13f8Z9YKf0HNMSkUmmh53kK4LkZkbN6pK&usp=drive_copy",
-      "featured": true,
+      "featured": false,
       "sections": [
         {
           "type": "text_block",
@@ -150,7 +150,7 @@
       "date": "2026-03-30",
       "category": "Philosophy",
       "featured_image": "https://drive.google.com/open?id=1p_c-G36Zk2MgfWgeU4jUZNLUqa-Fg62c&usp=drive_copy",
-      "featured": true,
+      "featured": false,
       "sections": [
         {
           "type": "text_block",
