@@ -44,12 +44,10 @@
     },
     {
       "id": "the-muse-cuff",
-      "no_detail": false,
+      "no_detail": true,
       "collection": "bracelets",
       "tagline": "",
-      "materials": [
-        "Gümüş / Bronze Core"
-      ],
+      "materials": [],
       "featured": false,
       "wolfandbadger": "",
       "more4id": "",
@@ -59,9 +57,8 @@
       "drive_images": [
         "https://drive.google.com/file/d/16wU85KOrd_jTkfYtYBD-NI_F1XkDHBGS/view?usp=sharing"
       ],
-      "name": "The Muse Cuff",
-      "story": "In ancient myth, the Muses were the daughters of Memory. They were nine sisters, each the keeper of an art: poetry, music, history, dance and the study of the stars. Before beginning a poem or a song, the poets of the ancient world would first call on them, asking for the right words to arrive. For thousands of years, the Muse has remained the quiet presence behind every new idea, the one who is listening before anything is made.\n\nThis cuff keeps that presence close. A woman's face in relief, her hair softly waved, her hand raised to her chin in quiet thought, rises from a wide band with a warm, antiqued finish, the light gathering on every raised line.\n\nHand-finished by a single master artisan.",
-      "_desc_field": ""
+      "name": "",
+      "story": ""
     }
   ]
 }
