@@ -43,6 +43,40 @@
       "title": "Between Two Worlds",
       "summary": "On the Mermaid Ring, and the figure who belongs to both shores.",
       "_desc_field": ""
+    },
+    {
+      "id": "four-horses-one-day",
+      "date": "2026-12-01",
+      "category": "Philosophy",
+      "featured_image": "https://lh3.googleusercontent.com/d/129EB3TfAPMiUXyE-BT-5HxbR-7pOsTIP",
+      "featured": true,
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "**The Oldest Clock**\n\nLong before clocks, the day was measured by the sky. And across the ancient world, it was horses that moved it. They brought the dawn, pulled the sun from one horizon to the other, ran with the wind and finally carried the night. The horse was not only an animal of strength; it was the animal of time itself.\n\n**Morning**\n\nIn some of the oldest hymns ever written, the dawn arrived with twin horsemen, riding just before sunrise to bring light and help to anyone who called on them. Our Twin Horses Earrings keep that first moment: two white horses side by side, and beneath them a single drop of red, like the first warm colour of morning.\n\n**Day**\n\nMore than three thousand years ago, someone made a small bronze horse pulling a great disc of gold: the sun, carried across the sky. Our Sun Horse Earrings carry that image, a golden horse above a sphere of brushed gold.\n\n**Wind**\n\nAn old desert legend tells that the first horse was made from a handful of the south wind. The Wind Horse Earrings answer with a long fall of fine golden chains that move with every turn of the head.\n\n**Night**\n\nAnd at the end of the day, a dark horse named Frost Mane carried the night, leaving dew on the grass at dawn. Our Night Horses Earrings close the circle: two dark horses and a single drop of white.\n\nFour pieces, one day. Each hand-finished by a single master artisan."
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/1CKbBTAhD1kpm6Z5cRHRYoRyTxperv1gD",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/1GrCW6Cssf8FdY0AeDBXVcOKGi1XdSWja",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/18n0Nc0JZqcHVFiU5DdCEFhyXm_DLAAaO",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "title": "Four Horses, One Day",
+      "summary": "On the horse as the keeper of time, from the first light to the last.",
+      "_desc_field": ""
     }
   ]
 }
