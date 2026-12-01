@@ -77,6 +77,34 @@
       "title": "Four Horses, One Day",
       "summary": "On the horse as the keeper of time, from the first light to the last.",
       "_desc_field": ""
+    },
+    {
+      "id": "fragment-serisi",
+      "date": "2026-12-01",
+      "category": "Philosophy",
+      "featured_image": "https://lh3.googleusercontent.com/d/1qGWpsjuc0hSGzp4Kha15R4RkfcAGuJAA",
+      "featured": false,
+      "sections": [
+        {
+          "type": "text_block",
+          "body": "**Faces in Pieces**\n\nMost of the faces of the ancient world have reached us incomplete. A brow, a cheek, a pair of closed eyes. Time has broken them, buried them and returned them to us in fragments. And yet, standing in front of them, we rarely feel that something is missing. What is lost invites the eye to complete it, and in that small act of completion, the face comes alive again.\n\n**Three Ways a Face Survives**\n\nSome faces were found in the earth, lifted from the soil after centuries. Some were never finished at all, left half-emerging from the stone in a sculptor's workshop. And some were found in the sea: bronze statues lost from ships, darkened by the water and brought back to the light by divers and fishermen.\n\nOur Fragment pieces follow these three paths. The earrings recall a face lifted from the earth, in a cool silver tone framed by a broken edge of gold. The ring keeps the silence of the unfinished workshop. The necklace carries a darker face, deep and smoky, like bronze returned from the deep.\n\n**The Beauty of Incompleteness**\n\nThere is a quiet freedom in a fragment. It does not ask to be perfect. It only asks to be looked at slowly. Each Fragment piece is hand-finished by a single master artisan, its edges left uneven, as if it had only just been found."
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/1RF5ivP3oxKOSJ_YdQD8OuLm50vEruOpc",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_block",
+          "image": "https://lh3.googleusercontent.com/d/11LrkEiHhhxOZkSjoUiB71gu0zHFOQpQP",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "title": "Fragment Serisi",
+      "summary": "On broken faces, and why a fragment can feel more alive than a whole.",
+      "_desc_field": ""
     }
   ]
 }
