@@ -81,7 +81,11 @@ permalink: "/index.html"
           {% if piece.featured %}
           <a href="/piece/{{ piece.id }}/index.html" class="piece-card reveal">
             <div class="piece-image">
+              {% if piece.drive_images and piece.drive_images | length > 0 and piece.drive_images[0] %}
+              <img src="{{ piece.drive_images[0] | drivethumb(600) }}" alt="{{ piece.name }} frontend image" loading="lazy">
+              {% else %}
               <img src="/{{ piece.images[0] | imgpath }}" alt="{{ piece.name }} frontend image" loading="lazy">
+              {% endif %}
             </div>
             <div class="piece-card-content">
               <h3 class="piece-name">{{ piece.name }}</h3>
