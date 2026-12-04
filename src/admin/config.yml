@@ -173,6 +173,16 @@ collections:
           - { label: "Meta Açıklama (SEO)", name: "meta_description", widget: "string" }
           - { label: "Giriş Görseli", name: "hero_image", widget: "image", required: false }
           - { label: "Giriş Metni", name: "intro_text", widget: "text" }
+          - { label: "Milestones Etiketi", name: "milestones_label", widget: "string", required: false }
+          - { label: "Milestones Başlığı", name: "milestones_title", widget: "string", required: false }
+          - label: "Milestones"
+            name: "milestones"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Tarih", name: "date", widget: "string" }
+              - { label: "Başlık", name: "title", widget: "string" }
+              - { label: "Açıklama", name: "description", widget: "text" }
 
       - file: "src/_data/journey_lore.json"
         label: "The Journey - The Lore Alt Sayfası"

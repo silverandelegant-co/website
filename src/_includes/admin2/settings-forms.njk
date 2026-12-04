@@ -845,6 +845,50 @@
             <div class="quill-editor" style="height: 250px;"></div>
           </div>
         </div>
+
+        <!-- Milestones -->
+        <div class="space-y-3 pt-4 border-t border-slate-800/80">
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-300">Milestones (Zaman Çizelgesi)</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="space-y-1">
+              <label class="text-[9px] uppercase tracking-wider text-slate-500">Bölüm Etiketi</label>
+              <input type="text" x-model="singleObjectData.milestones_label" class="block w-full bg-slate-900 border border-slate-800 rounded-lg py-1.5 px-3 text-xs text-slate-300" />
+            </div>
+            <div class="space-y-1">
+              <label class="text-[9px] uppercase tracking-wider text-slate-500">Bölüm Başlığı</label>
+              <input type="text" x-model="singleObjectData.milestones_title" class="block w-full bg-slate-900 border border-slate-800 rounded-lg py-1.5 px-3 text-xs text-slate-300" />
+            </div>
+          </div>
+          <div class="space-y-3">
+            <template x-for="(m, idx) in (singleObjectData.milestones || [])" :key="idx">
+              <div class="bg-slate-950/40 border border-slate-800/80 p-4 rounded-xl space-y-3 relative">
+                <div class="absolute top-3 right-4 flex items-center space-x-2">
+                  <button type="button" x-show="idx > 0" @click="const t = singleObjectData.milestones[idx]; singleObjectData.milestones.splice(idx, 1); singleObjectData.milestones.splice(idx-1, 0, t)" class="text-slate-500 hover:text-gold-400 text-xs"><i class="fa-solid fa-arrow-up"></i></button>
+                  <button type="button" x-show="idx < singleObjectData.milestones.length - 1" @click="const t = singleObjectData.milestones[idx]; singleObjectData.milestones.splice(idx, 1); singleObjectData.milestones.splice(idx+1, 0, t)" class="text-slate-500 hover:text-gold-400 text-xs"><i class="fa-solid fa-arrow-down"></i></button>
+                  <button type="button" @click="singleObjectData.milestones.splice(idx, 1)" class="text-slate-500 hover:text-red-400 text-xs"><i class="fa-solid fa-trash"></i></button>
+                </div>
+                <div class="grid grid-cols-3 gap-4 pr-20">
+                  <div class="space-y-1">
+                    <label class="text-[9px] uppercase tracking-wider text-slate-500">Tarih</label>
+                    <input type="text" x-model="m.date" class="block w-full bg-slate-900 border border-slate-800 rounded-lg py-1.5 px-3 text-xs text-slate-300" />
+                  </div>
+                  <div class="space-y-1 col-span-2">
+                    <label class="text-[9px] uppercase tracking-wider text-slate-500">Başlık</label>
+                    <input type="text" x-model="m.title" class="block w-full bg-slate-900 border border-slate-800 rounded-lg py-1.5 px-3 text-xs text-slate-300" />
+                  </div>
+                </div>
+                <div class="space-y-1">
+                  <label class="text-[9px] uppercase tracking-wider text-slate-500">Açıklama</label>
+                  <textarea x-model="m.description" rows="3" class="block w-full bg-slate-900 border border-slate-800 rounded-lg py-2 px-3 text-xs text-slate-300"></textarea>
+                </div>
+              </div>
+            </template>
+          </div>
+          <button type="button" @click="if (!singleObjectData.milestones) singleObjectData.milestones = []; singleObjectData.milestones.push({ date: '', title: '', description: '' })"
+            class="px-3 py-2 bg-slate-950 border border-slate-800 text-[10px] font-semibold text-gold-400 hover:text-gold-300 rounded-lg flex items-center space-x-1.5">
+            <i class="fa-solid fa-plus text-[9px]"></i><span>Yeni Milestone Ekle</span>
+          </button>
+        </div>
       </div>
 
       <!-- JOURNEY ESSAY SUB-PAGES (shared layout for all 5 essays) -->
