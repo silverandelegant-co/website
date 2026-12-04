@@ -1,30 +1,45 @@
 {
   "page_title": "The Journey | SILVER & ELEGANT",
   "meta_description": "The story of SILVER & ELEGANT so far: milestones, editorial features and a practice of independent craftsmanship.",
-  "hero_image": "https://drive.google.com/open?id=1UMAhUtqWb3UKpkhCxSRmQVTx90jNs39H&usp=drive_copy",
-  "intro_text": "SILVER & ELEGANT began in London in January 2025 with a simple intention: to make jewellery that is kept rather than replaced. Since then, the studio has grown steadily and deliberately, one collection, one collaboration and one hand-finished piece at a time.\n\nWhat follows is a record of that journey: the moments that shaped the studio, the people it has worked alongside and the places its work has been seen.",
+  "hero_image": "/https://drive.google.com/open?id=1UMAhUtqWb3UKpkhCxSRmQVTx90jNs39H&usp=drive_copy",
+  "intro_text": "SILVER & ELEGANT began in London in January 2025 with a simple intention: to make jewellery that is kept rather than replaced. Since then, the studio has grown at the pace of its craft, piece by piece.\n\nWhat follows is a record of that journey so far: the collaborations, features and recognitions that have shaped the studio.",
   "milestones_label": "Milestones",
-  "milestones_title": "The Timeline",
+  "milestones_title": "Founding in London",
   "milestones": [
     {
-      "date": "Jan 2025",
+      "date": "January 2025",
       "title": "Borehamwood Studio Founding",
-      "description": "Establishing the design practice in Hertfordshire, implementing the custom generative algorithms and digital render pipelines that define our visual aesthetics."
+      "description": "SILVER & ELEGANT is founded in London, beginning with a first collection of pieces designed or selected in London and hand-finished in Istanbul's Grand Bazaar."
     },
     {
-      "date": "Feb 2026",
-      "title": "London Fashion Week Runway",
-      "description": "Serving as official jewellery partner for Paul Costelloe's Autumn/Winter 2026 collection opening show at The Waldorf Hilton, London. Fusing sculptural bronze drops with runway couture."
+      "date": "Summer 2025",
+      "title": "Flanelle Magazine",
+      "description": "First editorial feature, in Flanelle Magazine."
     },
     {
-      "date": "May 2026",
-      "title": "Press & Curatorial Recognitions",
-      "description": "Admitted to the 'Black Sheep' status by NOT JUST A LABEL (NJAL) as pioneers in independent design. Creative features published in Flanelle Magazine and KALTBLUT Magazine editorial layouts."
+      "date": "Late 2025",
+      "title": "Not Just A Label",
+      "description": "Selected Designer on NOT JUST A LABEL (NJAL)."
     },
     {
-      "date": "2026",
-      "title": "RSA Fellowship Admission",
-      "description": "Founder Esen Tunalı Sarı is admitted as a Fellow of the Royal Society of Arts (FRSA) in recognition of her contributions to technology integration and contemporary craft practices."
+      "date": "February 2026",
+      "title": "London Fashion Week",
+      "description": "Official Jewellery Partner for Paul Costelloe's Autumn/Winter 2026 show at The Waldorf Hilton, London, with sculptural bronze pieces on the runway."
+    },
+    {
+      "date": "Summer 2026",
+      "title": "KALTBLUT Magazine",
+      "description": "Editorial feature in KALTBLUT Magazine."
+    },
+    {
+      "date": "September 2026",
+      "title": "British Fashion Council",
+      "description": "London Fashion Week Designer Profile, British Fashion Council."
+    },
+    {
+      "date": "September 2026",
+      "title": "SME Hertfordshire Business Awards",
+      "description": "Silver in the Business Innovation category, recognising the studio's use of artificial intelligence in building its visual world and communication."
     }
   ]
 }
